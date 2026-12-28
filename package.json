@@ -1,0 +1,33 @@
+{
+  "name": "scrapyard-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scrapyard 3D desktop game",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.scrapyard.game",
+    "productName": "Scrapyard 3D",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "index.html",
+      "models.js",
+      "three.min.js",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  }
+}
